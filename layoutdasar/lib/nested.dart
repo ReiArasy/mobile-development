@@ -26,6 +26,21 @@ class Nested extends StatelessWidget {
                 ],
               ),
             ),
+            Container(
+              padding: const EdgeInsets.all(8),
+              decoration: BoxDecoration(
+                color: Colors.red,
+                border: Border.all(color: Colors.purple, width: 4),
+                borderRadius: BorderRadius.circular(8),
+              ),
+              child: Column(
+                children: const [
+                  Icon(Icons.favorite, color: Colors.white),
+                  SizedBox(height: 5),
+                  Text("data"),
+                ],
+              ),
+            ),
           ],
         ),
       ),
